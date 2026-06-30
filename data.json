@@ -1,0 +1,1389 @@
+{
+ "generated": "2026-06-29",
+ "total_downloads": 1755,
+ "unique_products": 19,
+ "unique_orgs": 1095,
+ "date_range": {
+  "start": "2025-12-22",
+  "end": "2026-06-29"
+ },
+ "months": [
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06"
+ ],
+ "products": [
+  {
+   "product": "CHAI 2025 Impact Report",
+   "category": "Reports",
+   "total": 318,
+   "series": [
+    0,
+    0,
+    0,
+    81,
+    78,
+    74,
+    85
+   ]
+  },
+  {
+   "product": "Governance: Domain 1 \u2013 AI Policy",
+   "category": "Governance Framework",
+   "total": 307,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    95,
+    212
+   ]
+  },
+  {
+   "product": "Responsible AI Guide \u2013 Executive Summary",
+   "category": "Responsible AI Guide",
+   "total": 234,
+   "series": [
+    9,
+    28,
+    39,
+    41,
+    30,
+    47,
+    40
+   ]
+  },
+  {
+   "product": "AI Governance Framework (Overview)",
+   "category": "Governance Framework",
+   "total": 147,
+   "series": [
+    0,
+    0,
+    0,
+    12,
+    18,
+    44,
+    73
+   ]
+  },
+  {
+   "product": "AI in Medicaid Enrollment",
+   "category": "Medicaid AI Series",
+   "total": 134,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    118,
+    16
+   ]
+  },
+  {
+   "product": "Risk Categorization Tool",
+   "category": "Tools",
+   "total": 132,
+   "series": [
+    2,
+    16,
+    37,
+    15,
+    23,
+    19,
+    20
+   ]
+  },
+  {
+   "product": "Governance: Domain 2 \u2013 Organizational Structure",
+   "category": "Governance Framework",
+   "total": 80,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    30,
+    50
+   ]
+  },
+  {
+   "product": "BPG: Clinical Decision Support",
+   "category": "Best Practice Guides",
+   "total": 57,
+   "series": [
+    0,
+    20,
+    12,
+    5,
+    3,
+    6,
+    11
+   ]
+  },
+  {
+   "product": "Governance: Subdomain 4.2 \u2013 Risk & Impact Assessments",
+   "category": "Governance Framework",
+   "total": 57,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    16,
+    41
+   ]
+  },
+  {
+   "product": "Governance: Subdomain 4.1 \u2013 Responsible AI Lifecycle Mgmt",
+   "category": "Governance Framework",
+   "total": 45,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    32
+   ]
+  },
+  {
+   "product": "BPG: General Health Advice Chatbot",
+   "category": "Best Practice Guides",
+   "total": 43,
+   "series": [
+    0,
+    20,
+    6,
+    5,
+    8,
+    4,
+    0
+   ]
+  },
+  {
+   "product": "Governance: Domain 3 \u2013 Organizational Resources",
+   "category": "Governance Framework",
+   "total": 42,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    30
+   ]
+  },
+  {
+   "product": "Governance: Subdomain 4.5 \u2013 Education, Training & Feedback",
+   "category": "Governance Framework",
+   "total": 39,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    34
+   ]
+  },
+  {
+   "product": "Governance: Subdomain 4.3 \u2013 Responsible Data Mgmt & Use",
+   "category": "Governance Framework",
+   "total": 34,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    28
+   ]
+  },
+  {
+   "product": "BPG: EHR Information Retrieval",
+   "category": "Best Practice Guides",
+   "total": 31,
+   "series": [
+    0,
+    16,
+    7,
+    2,
+    1,
+    4,
+    1
+   ]
+  },
+  {
+   "product": "Governance: Subdomain 4.4 \u2013 Third-Party Management",
+   "category": "Governance Framework",
+   "total": 25,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    21
+   ]
+  },
+  {
+   "product": "BPG: Prior Authorization Criteria Matching",
+   "category": "Best Practice Guides",
+   "total": 21,
+   "series": [
+    0,
+    9,
+    1,
+    2,
+    3,
+    4,
+    2
+   ]
+  },
+  {
+   "product": "AI in Medicaid Adjudication",
+   "category": "Medicaid AI Series",
+   "total": 8,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    1
+   ]
+  },
+  {
+   "product": "Responsible AI Content (Community)",
+   "category": "Responsible AI Guide",
+   "total": 1,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "category": "Governance Framework",
+   "total": 776,
+   "series": [
+    0,
+    0,
+    0,
+    12,
+    18,
+    225,
+    521
+   ]
+  },
+  {
+   "category": "Reports",
+   "total": 318,
+   "series": [
+    0,
+    0,
+    0,
+    81,
+    78,
+    74,
+    85
+   ]
+  },
+  {
+   "category": "Responsible AI Guide",
+   "total": 235,
+   "series": [
+    9,
+    28,
+    39,
+    41,
+    30,
+    47,
+    41
+   ]
+  },
+  {
+   "category": "Best Practice Guides",
+   "total": 152,
+   "series": [
+    0,
+    65,
+    26,
+    14,
+    15,
+    18,
+    14
+   ]
+  },
+  {
+   "category": "Medicaid AI Series",
+   "total": 142,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    125,
+    17
+   ]
+  },
+  {
+   "category": "Tools",
+   "total": 132,
+   "series": [
+    2,
+    16,
+    37,
+    15,
+    23,
+    19,
+    20
+   ]
+  }
+ ],
+ "daily": [
+  {
+   "date": "2025-12-22",
+   "count": 2,
+   "cumulative": 2
+  },
+  {
+   "date": "2025-12-26",
+   "count": 1,
+   "cumulative": 3
+  },
+  {
+   "date": "2025-12-27",
+   "count": 1,
+   "cumulative": 4
+  },
+  {
+   "date": "2025-12-28",
+   "count": 1,
+   "cumulative": 5
+  },
+  {
+   "date": "2025-12-29",
+   "count": 1,
+   "cumulative": 6
+  },
+  {
+   "date": "2025-12-30",
+   "count": 2,
+   "cumulative": 8
+  },
+  {
+   "date": "2025-12-31",
+   "count": 3,
+   "cumulative": 11
+  },
+  {
+   "date": "2026-01-01",
+   "count": 1,
+   "cumulative": 12
+  },
+  {
+   "date": "2026-01-02",
+   "count": 1,
+   "cumulative": 13
+  },
+  {
+   "date": "2026-01-04",
+   "count": 1,
+   "cumulative": 14
+  },
+  {
+   "date": "2026-01-05",
+   "count": 4,
+   "cumulative": 18
+  },
+  {
+   "date": "2026-01-06",
+   "count": 9,
+   "cumulative": 27
+  },
+  {
+   "date": "2026-01-07",
+   "count": 6,
+   "cumulative": 33
+  },
+  {
+   "date": "2026-01-08",
+   "count": 5,
+   "cumulative": 38
+  },
+  {
+   "date": "2026-01-09",
+   "count": 6,
+   "cumulative": 44
+  },
+  {
+   "date": "2026-01-10",
+   "count": 2,
+   "cumulative": 46
+  },
+  {
+   "date": "2026-01-11",
+   "count": 2,
+   "cumulative": 48
+  },
+  {
+   "date": "2026-01-12",
+   "count": 12,
+   "cumulative": 60
+  },
+  {
+   "date": "2026-01-13",
+   "count": 7,
+   "cumulative": 67
+  },
+  {
+   "date": "2026-01-14",
+   "count": 5,
+   "cumulative": 72
+  },
+  {
+   "date": "2026-01-15",
+   "count": 2,
+   "cumulative": 74
+  },
+  {
+   "date": "2026-01-16",
+   "count": 5,
+   "cumulative": 79
+  },
+  {
+   "date": "2026-01-17",
+   "count": 3,
+   "cumulative": 82
+  },
+  {
+   "date": "2026-01-18",
+   "count": 2,
+   "cumulative": 84
+  },
+  {
+   "date": "2026-01-19",
+   "count": 2,
+   "cumulative": 86
+  },
+  {
+   "date": "2026-01-20",
+   "count": 3,
+   "cumulative": 89
+  },
+  {
+   "date": "2026-01-21",
+   "count": 2,
+   "cumulative": 91
+  },
+  {
+   "date": "2026-01-22",
+   "count": 2,
+   "cumulative": 93
+  },
+  {
+   "date": "2026-01-23",
+   "count": 2,
+   "cumulative": 95
+  },
+  {
+   "date": "2026-01-24",
+   "count": 2,
+   "cumulative": 97
+  },
+  {
+   "date": "2026-01-25",
+   "count": 1,
+   "cumulative": 98
+  },
+  {
+   "date": "2026-01-26",
+   "count": 5,
+   "cumulative": 103
+  },
+  {
+   "date": "2026-01-27",
+   "count": 3,
+   "cumulative": 106
+  },
+  {
+   "date": "2026-01-28",
+   "count": 7,
+   "cumulative": 113
+  },
+  {
+   "date": "2026-01-29",
+   "count": 2,
+   "cumulative": 115
+  },
+  {
+   "date": "2026-01-30",
+   "count": 4,
+   "cumulative": 119
+  },
+  {
+   "date": "2026-01-31",
+   "count": 1,
+   "cumulative": 120
+  },
+  {
+   "date": "2026-02-01",
+   "count": 2,
+   "cumulative": 122
+  },
+  {
+   "date": "2026-02-02",
+   "count": 1,
+   "cumulative": 123
+  },
+  {
+   "date": "2026-02-03",
+   "count": 11,
+   "cumulative": 134
+  },
+  {
+   "date": "2026-02-04",
+   "count": 4,
+   "cumulative": 138
+  },
+  {
+   "date": "2026-02-05",
+   "count": 14,
+   "cumulative": 152
+  },
+  {
+   "date": "2026-02-06",
+   "count": 5,
+   "cumulative": 157
+  },
+  {
+   "date": "2026-02-07",
+   "count": 1,
+   "cumulative": 158
+  },
+  {
+   "date": "2026-02-09",
+   "count": 6,
+   "cumulative": 164
+  },
+  {
+   "date": "2026-02-10",
+   "count": 2,
+   "cumulative": 166
+  },
+  {
+   "date": "2026-02-11",
+   "count": 5,
+   "cumulative": 171
+  },
+  {
+   "date": "2026-02-12",
+   "count": 1,
+   "cumulative": 172
+  },
+  {
+   "date": "2026-02-13",
+   "count": 1,
+   "cumulative": 173
+  },
+  {
+   "date": "2026-02-16",
+   "count": 5,
+   "cumulative": 178
+  },
+  {
+   "date": "2026-02-17",
+   "count": 4,
+   "cumulative": 182
+  },
+  {
+   "date": "2026-02-18",
+   "count": 8,
+   "cumulative": 190
+  },
+  {
+   "date": "2026-02-19",
+   "count": 6,
+   "cumulative": 196
+  },
+  {
+   "date": "2026-02-20",
+   "count": 3,
+   "cumulative": 199
+  },
+  {
+   "date": "2026-02-21",
+   "count": 2,
+   "cumulative": 201
+  },
+  {
+   "date": "2026-02-22",
+   "count": 3,
+   "cumulative": 204
+  },
+  {
+   "date": "2026-02-23",
+   "count": 7,
+   "cumulative": 211
+  },
+  {
+   "date": "2026-02-24",
+   "count": 1,
+   "cumulative": 212
+  },
+  {
+   "date": "2026-02-25",
+   "count": 4,
+   "cumulative": 216
+  },
+  {
+   "date": "2026-02-26",
+   "count": 3,
+   "cumulative": 219
+  },
+  {
+   "date": "2026-02-27",
+   "count": 3,
+   "cumulative": 222
+  },
+  {
+   "date": "2026-03-02",
+   "count": 5,
+   "cumulative": 227
+  },
+  {
+   "date": "2026-03-03",
+   "count": 4,
+   "cumulative": 231
+  },
+  {
+   "date": "2026-03-04",
+   "count": 7,
+   "cumulative": 238
+  },
+  {
+   "date": "2026-03-05",
+   "count": 5,
+   "cumulative": 243
+  },
+  {
+   "date": "2026-03-06",
+   "count": 4,
+   "cumulative": 247
+  },
+  {
+   "date": "2026-03-07",
+   "count": 1,
+   "cumulative": 248
+  },
+  {
+   "date": "2026-03-09",
+   "count": 3,
+   "cumulative": 251
+  },
+  {
+   "date": "2026-03-10",
+   "count": 3,
+   "cumulative": 254
+  },
+  {
+   "date": "2026-03-11",
+   "count": 19,
+   "cumulative": 273
+  },
+  {
+   "date": "2026-03-12",
+   "count": 13,
+   "cumulative": 286
+  },
+  {
+   "date": "2026-03-13",
+   "count": 18,
+   "cumulative": 304
+  },
+  {
+   "date": "2026-03-14",
+   "count": 6,
+   "cumulative": 310
+  },
+  {
+   "date": "2026-03-15",
+   "count": 2,
+   "cumulative": 312
+  },
+  {
+   "date": "2026-03-16",
+   "count": 7,
+   "cumulative": 319
+  },
+  {
+   "date": "2026-03-17",
+   "count": 5,
+   "cumulative": 324
+  },
+  {
+   "date": "2026-03-18",
+   "count": 6,
+   "cumulative": 330
+  },
+  {
+   "date": "2026-03-19",
+   "count": 10,
+   "cumulative": 340
+  },
+  {
+   "date": "2026-03-20",
+   "count": 5,
+   "cumulative": 345
+  },
+  {
+   "date": "2026-03-21",
+   "count": 1,
+   "cumulative": 346
+  },
+  {
+   "date": "2026-03-22",
+   "count": 1,
+   "cumulative": 347
+  },
+  {
+   "date": "2026-03-23",
+   "count": 4,
+   "cumulative": 351
+  },
+  {
+   "date": "2026-03-24",
+   "count": 5,
+   "cumulative": 356
+  },
+  {
+   "date": "2026-03-25",
+   "count": 6,
+   "cumulative": 362
+  },
+  {
+   "date": "2026-03-26",
+   "count": 5,
+   "cumulative": 367
+  },
+  {
+   "date": "2026-03-27",
+   "count": 5,
+   "cumulative": 372
+  },
+  {
+   "date": "2026-03-28",
+   "count": 2,
+   "cumulative": 374
+  },
+  {
+   "date": "2026-03-29",
+   "count": 1,
+   "cumulative": 375
+  },
+  {
+   "date": "2026-03-30",
+   "count": 4,
+   "cumulative": 379
+  },
+  {
+   "date": "2026-03-31",
+   "count": 6,
+   "cumulative": 385
+  },
+  {
+   "date": "2026-04-01",
+   "count": 13,
+   "cumulative": 398
+  },
+  {
+   "date": "2026-04-02",
+   "count": 9,
+   "cumulative": 407
+  },
+  {
+   "date": "2026-04-03",
+   "count": 4,
+   "cumulative": 411
+  },
+  {
+   "date": "2026-04-04",
+   "count": 3,
+   "cumulative": 414
+  },
+  {
+   "date": "2026-04-05",
+   "count": 1,
+   "cumulative": 415
+  },
+  {
+   "date": "2026-04-06",
+   "count": 3,
+   "cumulative": 418
+  },
+  {
+   "date": "2026-04-07",
+   "count": 9,
+   "cumulative": 427
+  },
+  {
+   "date": "2026-04-08",
+   "count": 11,
+   "cumulative": 438
+  },
+  {
+   "date": "2026-04-09",
+   "count": 5,
+   "cumulative": 443
+  },
+  {
+   "date": "2026-04-10",
+   "count": 9,
+   "cumulative": 452
+  },
+  {
+   "date": "2026-04-11",
+   "count": 3,
+   "cumulative": 455
+  },
+  {
+   "date": "2026-04-12",
+   "count": 2,
+   "cumulative": 457
+  },
+  {
+   "date": "2026-04-13",
+   "count": 8,
+   "cumulative": 465
+  },
+  {
+   "date": "2026-04-14",
+   "count": 9,
+   "cumulative": 474
+  },
+  {
+   "date": "2026-04-15",
+   "count": 6,
+   "cumulative": 480
+  },
+  {
+   "date": "2026-04-16",
+   "count": 4,
+   "cumulative": 484
+  },
+  {
+   "date": "2026-04-17",
+   "count": 2,
+   "cumulative": 486
+  },
+  {
+   "date": "2026-04-18",
+   "count": 1,
+   "cumulative": 487
+  },
+  {
+   "date": "2026-04-19",
+   "count": 3,
+   "cumulative": 490
+  },
+  {
+   "date": "2026-04-20",
+   "count": 6,
+   "cumulative": 496
+  },
+  {
+   "date": "2026-04-21",
+   "count": 8,
+   "cumulative": 504
+  },
+  {
+   "date": "2026-04-22",
+   "count": 4,
+   "cumulative": 508
+  },
+  {
+   "date": "2026-04-23",
+   "count": 5,
+   "cumulative": 513
+  },
+  {
+   "date": "2026-04-24",
+   "count": 4,
+   "cumulative": 517
+  },
+  {
+   "date": "2026-04-25",
+   "count": 2,
+   "cumulative": 519
+  },
+  {
+   "date": "2026-04-26",
+   "count": 3,
+   "cumulative": 522
+  },
+  {
+   "date": "2026-04-27",
+   "count": 6,
+   "cumulative": 528
+  },
+  {
+   "date": "2026-04-28",
+   "count": 9,
+   "cumulative": 537
+  },
+  {
+   "date": "2026-04-29",
+   "count": 8,
+   "cumulative": 545
+  },
+  {
+   "date": "2026-04-30",
+   "count": 4,
+   "cumulative": 549
+  },
+  {
+   "date": "2026-05-01",
+   "count": 5,
+   "cumulative": 554
+  },
+  {
+   "date": "2026-05-02",
+   "count": 6,
+   "cumulative": 560
+  },
+  {
+   "date": "2026-05-03",
+   "count": 1,
+   "cumulative": 561
+  },
+  {
+   "date": "2026-05-04",
+   "count": 10,
+   "cumulative": 571
+  },
+  {
+   "date": "2026-05-05",
+   "count": 6,
+   "cumulative": 577
+  },
+  {
+   "date": "2026-05-06",
+   "count": 8,
+   "cumulative": 585
+  },
+  {
+   "date": "2026-05-07",
+   "count": 7,
+   "cumulative": 592
+  },
+  {
+   "date": "2026-05-08",
+   "count": 4,
+   "cumulative": 596
+  },
+  {
+   "date": "2026-05-09",
+   "count": 2,
+   "cumulative": 598
+  },
+  {
+   "date": "2026-05-10",
+   "count": 4,
+   "cumulative": 602
+  },
+  {
+   "date": "2026-05-11",
+   "count": 35,
+   "cumulative": 637
+  },
+  {
+   "date": "2026-05-12",
+   "count": 38,
+   "cumulative": 675
+  },
+  {
+   "date": "2026-05-13",
+   "count": 38,
+   "cumulative": 713
+  },
+  {
+   "date": "2026-05-14",
+   "count": 11,
+   "cumulative": 724
+  },
+  {
+   "date": "2026-05-15",
+   "count": 12,
+   "cumulative": 736
+  },
+  {
+   "date": "2026-05-16",
+   "count": 3,
+   "cumulative": 739
+  },
+  {
+   "date": "2026-05-17",
+   "count": 1,
+   "cumulative": 740
+  },
+  {
+   "date": "2026-05-18",
+   "count": 21,
+   "cumulative": 761
+  },
+  {
+   "date": "2026-05-19",
+   "count": 13,
+   "cumulative": 774
+  },
+  {
+   "date": "2026-05-20",
+   "count": 14,
+   "cumulative": 788
+  },
+  {
+   "date": "2026-05-21",
+   "count": 11,
+   "cumulative": 799
+  },
+  {
+   "date": "2026-05-22",
+   "count": 3,
+   "cumulative": 802
+  },
+  {
+   "date": "2026-05-23",
+   "count": 1,
+   "cumulative": 803
+  },
+  {
+   "date": "2026-05-24",
+   "count": 2,
+   "cumulative": 805
+  },
+  {
+   "date": "2026-05-25",
+   "count": 5,
+   "cumulative": 810
+  },
+  {
+   "date": "2026-05-26",
+   "count": 8,
+   "cumulative": 818
+  },
+  {
+   "date": "2026-05-27",
+   "count": 50,
+   "cumulative": 868
+  },
+  {
+   "date": "2026-05-28",
+   "count": 50,
+   "cumulative": 918
+  },
+  {
+   "date": "2026-05-29",
+   "count": 94,
+   "cumulative": 1012
+  },
+  {
+   "date": "2026-05-30",
+   "count": 36,
+   "cumulative": 1048
+  },
+  {
+   "date": "2026-05-31",
+   "count": 9,
+   "cumulative": 1057
+  },
+  {
+   "date": "2026-06-01",
+   "count": 127,
+   "cumulative": 1184
+  },
+  {
+   "date": "2026-06-02",
+   "count": 58,
+   "cumulative": 1242
+  },
+  {
+   "date": "2026-06-03",
+   "count": 38,
+   "cumulative": 1280
+  },
+  {
+   "date": "2026-06-04",
+   "count": 45,
+   "cumulative": 1325
+  },
+  {
+   "date": "2026-06-05",
+   "count": 30,
+   "cumulative": 1355
+  },
+  {
+   "date": "2026-06-06",
+   "count": 6,
+   "cumulative": 1361
+  },
+  {
+   "date": "2026-06-07",
+   "count": 20,
+   "cumulative": 1381
+  },
+  {
+   "date": "2026-06-08",
+   "count": 34,
+   "cumulative": 1415
+  },
+  {
+   "date": "2026-06-09",
+   "count": 29,
+   "cumulative": 1444
+  },
+  {
+   "date": "2026-06-10",
+   "count": 45,
+   "cumulative": 1489
+  },
+  {
+   "date": "2026-06-11",
+   "count": 25,
+   "cumulative": 1514
+  },
+  {
+   "date": "2026-06-12",
+   "count": 11,
+   "cumulative": 1525
+  },
+  {
+   "date": "2026-06-13",
+   "count": 2,
+   "cumulative": 1527
+  },
+  {
+   "date": "2026-06-14",
+   "count": 5,
+   "cumulative": 1532
+  },
+  {
+   "date": "2026-06-15",
+   "count": 37,
+   "cumulative": 1569
+  },
+  {
+   "date": "2026-06-16",
+   "count": 23,
+   "cumulative": 1592
+  },
+  {
+   "date": "2026-06-17",
+   "count": 25,
+   "cumulative": 1617
+  },
+  {
+   "date": "2026-06-18",
+   "count": 11,
+   "cumulative": 1628
+  },
+  {
+   "date": "2026-06-19",
+   "count": 17,
+   "cumulative": 1645
+  },
+  {
+   "date": "2026-06-20",
+   "count": 1,
+   "cumulative": 1646
+  },
+  {
+   "date": "2026-06-21",
+   "count": 9,
+   "cumulative": 1655
+  },
+  {
+   "date": "2026-06-22",
+   "count": 27,
+   "cumulative": 1682
+  },
+  {
+   "date": "2026-06-23",
+   "count": 17,
+   "cumulative": 1699
+  },
+  {
+   "date": "2026-06-24",
+   "count": 13,
+   "cumulative": 1712
+  },
+  {
+   "date": "2026-06-25",
+   "count": 21,
+   "cumulative": 1733
+  },
+  {
+   "date": "2026-06-26",
+   "count": 14,
+   "cumulative": 1747
+  },
+  {
+   "date": "2026-06-27",
+   "count": 1,
+   "cumulative": 1748
+  },
+  {
+   "date": "2026-06-28",
+   "count": 6,
+   "cumulative": 1754
+  },
+  {
+   "date": "2026-06-29",
+   "count": 1,
+   "cumulative": 1755
+  }
+ ],
+ "monthly_totals": [
+  {
+   "month": "2025-12",
+   "count": 11,
+   "orgs": 10
+  },
+  {
+   "month": "2026-01",
+   "count": 109,
+   "orgs": 82
+  },
+  {
+   "month": "2026-02",
+   "count": 102,
+   "orgs": 74
+  },
+  {
+   "month": "2026-03",
+   "count": 163,
+   "orgs": 130
+  },
+  {
+   "month": "2026-04",
+   "count": 164,
+   "orgs": 136
+  },
+  {
+   "month": "2026-05",
+   "count": 508,
+   "orgs": 357
+  },
+  {
+   "month": "2026-06",
+   "count": 698,
+   "orgs": 409
+  }
+ ],
+ "top_orgs": [
+  {
+   "org": "CHAI",
+   "count": 12
+  },
+  {
+   "org": "National Council for Mental Wellbeing",
+   "count": 9
+  },
+  {
+   "org": "SaludAlma",
+   "count": 9
+  },
+  {
+   "org": "Self",
+   "count": 8
+  },
+  {
+   "org": "Emirates Health Services",
+   "count": 8
+  },
+  {
+   "org": "Hospital Authority of Miller County",
+   "count": 8
+  },
+  {
+   "org": "Waypoint Centre for Mental Health Care",
+   "count": 8
+  },
+  {
+   "org": "Catholic Health Long Island",
+   "count": 8
+  },
+  {
+   "org": "University of Iowa Cytogenetics and Molecular Laboratory",
+   "count": 8
+  },
+  {
+   "org": "Student",
+   "count": 7
+  },
+  {
+   "org": "UMH-West",
+   "count": 7
+  },
+  {
+   "org": "Keywell.ai",
+   "count": 7
+  },
+  {
+   "org": "Mayo Clinic",
+   "count": 6
+  },
+  {
+   "org": "Sutter Health",
+   "count": 6
+  },
+  {
+   "org": "FOLKS",
+   "count": 6
+  },
+  {
+   "org": "DaVita",
+   "count": 6
+  },
+  {
+   "org": "Bassett Healthcare Network",
+   "count": 6
+  },
+  {
+   "org": "Optum",
+   "count": 5
+  },
+  {
+   "org": "chai",
+   "count": 5
+  },
+  {
+   "org": "Mercy",
+   "count": 5
+  }
+ ],
+ "org_not_provided": 337
+}

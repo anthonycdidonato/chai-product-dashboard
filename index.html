@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CHAI Product Download Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root{
+    --dark-blue:#003E56; --med-blue:#006689; --light-blue:#9ED4E5;
+    --green:#6C9B35; --red:#D91F26; --orange:#FF9933; --yellow:#FFD880;
+    --white:#FFFFFF; --light-gray:#F0EFEA; --med-gray:#9E9F99; --dark-gray:#312F2F;
+    --ink:#312F2F;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+       color:var(--ink);background:var(--light-gray);line-height:1.5;}
+  a{color:var(--med-blue)}
+  /* Header */
+  header{background:var(--dark-blue);color:#fff;padding:34px 28px 30px;position:relative;overflow:hidden}
+  header .pattern{position:absolute;inset:0;opacity:.10;
+    background-image:
+      linear-gradient(var(--light-blue) 2px,transparent 2px),
+      linear-gradient(90deg,var(--light-blue) 2px,transparent 2px);
+    background-size:18px 18px;pointer-events:none}
+  header .wrap{position:relative;max-width:1180px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand .mark{display:flex;gap:3px}
+  .brand .mark span{width:11px;height:11px;border-radius:2px;display:block}
+  h1{font-size:26px;font-weight:700;margin:0;letter-spacing:.2px}
+  header p.sub{margin:8px 0 0;color:var(--light-blue);font-size:14px;max-width:760px}
+  .meta-line{margin-top:14px;font-size:12.5px;color:#cfe6ef}
+  main{max-width:1180px;margin:0 auto;padding:26px 22px 60px}
+  /* KPI cards */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:26px}
+  .kpi{background:#fff;border-radius:10px;padding:18px 18px 16px;border-top:4px solid var(--med-blue);
+       box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .kpi .v{font-size:30px;font-weight:700;color:var(--dark-blue);line-height:1.1}
+  .kpi .l{font-size:12.5px;color:var(--med-gray);margin-top:6px;text-transform:uppercase;letter-spacing:.5px}
+  .kpi:nth-child(2){border-color:var(--green)}
+  .kpi:nth-child(3){border-color:var(--orange)}
+  .kpi:nth-child(4){border-color:var(--red)}
+  /* cards/grid */
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:1.6fr 1fr}
+  .g2b{grid-template-columns:1fr 1fr}
+  .card{background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06);margin-bottom:18px}
+  .card h2{font-size:16px;margin:0 0 4px;color:var(--dark-blue)}
+  .card .desc{font-size:12.5px;color:var(--med-gray);margin:0 0 14px}
+  .chart-box{position:relative;height:320px}
+  .chart-box.sm{height:300px}
+  /* table */
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--light-gray)}
+  th{color:var(--med-gray);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px}
+  td.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--dark-blue)}
+  .pill{display:inline-block;font-size:11px;padding:2px 9px;border-radius:20px;color:#fff;font-weight:600;white-space:nowrap}
+  .spark{display:flex;align-items:flex-end;gap:2px;height:26px}
+  .spark i{flex:1;background:var(--light-blue);border-radius:1px;min-height:2px;display:block}
+  .legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px;font-size:12.5px;color:var(--ink)}
+  .legend span{display:flex;align-items:center;gap:6px}
+  .legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+  footer{max-width:1180px;margin:0 auto;padding:0 22px 50px;color:var(--med-gray);font-size:12px}
+  .priv{background:#fff;border-left:4px solid var(--green);padding:14px 16px;border-radius:6px;font-size:12.5px;color:var(--ink)}
+  @media(max-width:880px){.kpis{grid-template-columns:repeat(2,1fr)}.g2,.g2b{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark">
+        <span style="background:var(--light-blue)"></span>
+        <span style="background:var(--green)"></span>
+        <span style="background:var(--orange)"></span>
+        <span style="background:var(--yellow)"></span>
+      </div>
+      <h1>CHAI&nbsp;·&nbsp;Product Download Dashboard</h1>
+    </div>
+    <p class="sub">Adoption and trends across CHAI’s published resources — governance framework, best-practice guides,
+       tools and reports — based on gated download submissions.</p>
+    <div class="meta-line" id="metaLine">Loading…</div>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" id="kpis"></section>
+
+  <div class="grid g2">
+    <div class="card">
+      <h2>Cumulative downloads over time</h2>
+      <p class="desc">Total gated downloads accumulated by date.</p>
+      <div class="chart-box"><canvas id="cumChart"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Downloads by product family</h2>
+      <p class="desc">Share of downloads across CHAI product categories.</p>
+      <div class="chart-box"><canvas id="catChart"></canvas></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Monthly download volume by product family</h2>
+    <p class="desc">New gated downloads per month, stacked by category — shows momentum and shifting interest.</p>
+    <div class="chart-box"><canvas id="monthChart"></canvas></div>
+  </div>
+
+  <div class="card">
+    <h2>Products by total downloads</h2>
+    <p class="desc">Every unique CHAI product, with its monthly download trend.</p>
+    <table id="prodTable">
+      <thead><tr><th>Product</th><th>Family</th><th>Trend</th><th style="text-align:right">Downloads</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="grid g2b">
+    <div class="card">
+      <h2>Top organizations</h2>
+      <p class="desc">Organizations with the most downloads (self-reported, free-text).</p>
+      <div class="chart-box sm"><canvas id="orgChart"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Organization engagement over time</h2>
+      <p class="desc">Distinct organizations downloading each month vs. total downloads.</p>
+      <div class="chart-box sm"><canvas id="orgTimeChart"></canvas></div>
+    </div>
+  </div>
+
+  <div class="priv" id="privNote"></div>
+</main>
+
+<footer>
+  <p>CHAI — Coalition for Health AI. Dashboard generated from gated submission exports.
+     Branding per the CHAI visual identity color system.</p>
+</footer>
+
+<script>
+const C={darkBlue:'#003E56',medBlue:'#006689',lightBlue:'#9ED4E5',green:'#6C9B35',
+  red:'#D91F26',orange:'#FF9933',yellow:'#FFD880',medGray:'#9E9F99',lightGray:'#F0EFEA',ink:'#312F2F'};
+const CAT_COLORS={
+  'Governance Framework':C.darkBlue,
+  'Responsible AI Guide':C.medBlue,
+  'Best Practice Guides':C.green,
+  'Medicaid AI Series':C.orange,
+  'Reports':C.red,
+  'Tools':'#E0A93B',
+  'Other':C.medGray
+};
+const fmt=n=>n.toLocaleString('en-US');
+Chart.defaults.font.family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif";
+Chart.defaults.color=C.ink;
+
+fetch('data.json').then(r=>r.json()).then(D=>{
+  const monthLabel=m=>{const[y,mm]=m.split('-');return new Date(y,mm-1,1).toLocaleDateString('en-US',{month:'short',year:'2-digit'});};
+
+  document.getElementById('metaLine').textContent=
+    `Data range: ${D.date_range.start} → ${D.date_range.end}  ·  Generated ${D.generated}  ·  ${fmt(D.total_downloads)} downloads`;
+
+  // KPIs
+  const kpis=[
+    [fmt(D.total_downloads),'Total downloads'],
+    [fmt(D.unique_products),'Unique products'],
+    [fmt(D.unique_orgs),'Organizations'],
+    [D.months.length+' mo','Months tracked'],
+  ];
+  document.getElementById('kpis').innerHTML=kpis.map(k=>
+    `<div class="kpi"><div class="v">${k[0]}</div><div class="l">${k[1]}</div></div>`).join('');
+
+  // Cumulative line
+  new Chart(cumChart,{type:'line',data:{labels:D.daily.map(d=>d.date),
+    datasets:[{data:D.daily.map(d=>d.cumulative),borderColor:C.darkBlue,
+      backgroundColor:'rgba(0,62,86,.10)',fill:true,tension:.25,pointRadius:0,borderWidth:2}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
+      scales:{x:{ticks:{maxTicksLimit:8,color:C.medGray},grid:{display:false}},
+              y:{beginAtZero:true,ticks:{color:C.medGray},grid:{color:C.lightGray}}}}});
+
+  // Category doughnut
+  new Chart(catChart,{type:'doughnut',data:{labels:D.categories.map(c=>c.category),
+    datasets:[{data:D.categories.map(c=>c.total),
+      backgroundColor:D.categories.map(c=>CAT_COLORS[c.category]||C.medGray),borderColor:'#fff',borderWidth:2}]},
+    options:{responsive:true,maintainAspectRatio:false,cutout:'58%',
+      plugins:{legend:{position:'right',labels:{boxWidth:12,font:{size:11.5}}}}}});
+
+  // Monthly stacked by category
+  new Chart(monthChart,{type:'bar',data:{labels:D.months.map(monthLabel),
+    datasets:D.categories.map(c=>({label:c.category,data:c.series,
+      backgroundColor:CAT_COLORS[c.category]||C.medGray,stack:'s'}))},
+    options:{responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{position:'bottom',labels:{boxWidth:12,font:{size:11.5}}}},
+      scales:{x:{stacked:true,grid:{display:false},ticks:{color:C.medGray}},
+              y:{stacked:true,beginAtZero:true,grid:{color:C.lightGray},ticks:{color:C.medGray}}}}});
+
+  // Product table
+  const max=Math.max(...D.products.flatMap(p=>p.series));
+  document.querySelector('#prodTable tbody').innerHTML=D.products.map(p=>{
+    const col=CAT_COLORS[p.category]||C.medGray;
+    const spark=`<div class="spark">${p.series.map(v=>
+      `<i style="height:${Math.max(2,Math.round(v/max*26))}px;background:${col}"></i>`).join('')}</div>`;
+    return `<tr><td>${p.product}</td>
+      <td><span class="pill" style="background:${col}">${p.category}</span></td>
+      <td style="width:160px">${spark}</td>
+      <td class="num">${fmt(p.total)}</td></tr>`;}).join('');
+
+  // Top orgs
+  const orgs=D.top_orgs.slice(0,12);
+  new Chart(orgChart,{type:'bar',data:{labels:orgs.map(o=>o.org),
+    datasets:[{data:orgs.map(o=>o.count),backgroundColor:C.medBlue,borderRadius:3}]},
+    options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
+      scales:{x:{beginAtZero:true,grid:{color:C.lightGray},ticks:{color:C.medGray}},
+              y:{grid:{display:false},ticks:{color:C.ink,font:{size:11}}}}}});
+
+  // Org engagement over time
+  new Chart(orgTimeChart,{data:{labels:D.monthly_totals.map(m=>monthLabel(m.month)),
+    datasets:[
+      {type:'bar',label:'Downloads',data:D.monthly_totals.map(m=>m.count),
+        backgroundColor:C.lightBlue,borderRadius:3,order:2},
+      {type:'line',label:'Distinct organizations',data:D.monthly_totals.map(m=>m.orgs),
+        borderColor:C.orange,backgroundColor:C.orange,tension:.25,borderWidth:2,pointRadius:3,yAxisID:'y1',order:1}]},
+    options:{responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{position:'bottom',labels:{boxWidth:12,font:{size:11.5}}}},
+      scales:{x:{grid:{display:false},ticks:{color:C.medGray}},
+              y:{beginAtZero:true,grid:{color:C.lightGray},ticks:{color:C.medGray}},
+              y1:{position:'right',beginAtZero:true,grid:{display:false},ticks:{color:C.medGray}}}}});
+
+  document.getElementById('privNote').innerHTML=
+    `<strong>Privacy:</strong> This dashboard intentionally excludes all personally identifiable information.
+     Submitter names and email addresses from the source exports are never loaded or displayed — only
+     product (asset URL), self-reported organization, and timestamps are aggregated.
+     ${fmt(D.org_not_provided)} submissions had no organization provided and are excluded from the organization views.`;
+});
+</script>
+</body>
+</html>
