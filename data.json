@@ -1,11 +1,11 @@
 {
- "generated": "2026-06-29",
- "total_downloads": 1755,
- "unique_products": 19,
- "unique_orgs": 1095,
+ "generated": "2026-07-14",
+ "total_downloads": 2048,
+ "unique_products": 26,
+ "unique_orgs": 1231,
  "date_range": {
   "start": "2025-12-22",
-  "end": "2026-06-29"
+  "end": "2026-07-14"
  },
  "months": [
   "2025-12",
@@ -14,27 +14,14 @@
   "2026-03",
   "2026-04",
   "2026-05",
-  "2026-06"
+  "2026-06",
+  "2026-07"
  ],
  "products": [
   {
-   "product": "CHAI 2025 Impact Report",
-   "category": "Reports",
-   "total": 318,
-   "series": [
-    0,
-    0,
-    0,
-    81,
-    78,
-    74,
-    85
-   ]
-  },
-  {
    "product": "Governance: Domain 1 \u2013 AI Policy",
    "category": "Governance Framework",
-   "total": 307,
+   "total": 354,
    "series": [
     0,
     0,
@@ -42,13 +29,29 @@
     0,
     0,
     95,
-    212
+    219,
+    40
+   ]
+  },
+  {
+   "product": "CHAI 2025 Impact Report",
+   "category": "Reports",
+   "total": 339,
+   "series": [
+    0,
+    0,
+    0,
+    81,
+    78,
+    74,
+    89,
+    17
    ]
   },
   {
    "product": "Responsible AI Guide \u2013 Executive Summary",
    "category": "Responsible AI Guide",
-   "total": 234,
+   "total": 245,
    "series": [
     9,
     28,
@@ -56,41 +59,14 @@
     41,
     30,
     47,
-    40
-   ]
-  },
-  {
-   "product": "AI Governance Framework (Overview)",
-   "category": "Governance Framework",
-   "total": 147,
-   "series": [
-    0,
-    0,
-    0,
-    12,
-    18,
-    44,
-    73
-   ]
-  },
-  {
-   "product": "AI in Medicaid Enrollment",
-   "category": "Medicaid AI Series",
-   "total": 134,
-   "series": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    118,
-    16
+    43,
+    8
    ]
   },
   {
    "product": "Risk Categorization Tool",
    "category": "Tools",
-   "total": 132,
+   "total": 160,
    "series": [
     2,
     16,
@@ -98,13 +74,44 @@
     15,
     23,
     19,
-    20
+    23,
+    25
+   ]
+  },
+  {
+   "product": "AI Governance Framework (Overview)",
+   "category": "Governance Framework",
+   "total": 157,
+   "series": [
+    0,
+    0,
+    0,
+    12,
+    18,
+    44,
+    74,
+    9
+   ]
+  },
+  {
+   "product": "AI in Medicaid Enrollment",
+   "category": "Medicaid AI Series",
+   "total": 144,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    118,
+    16,
+    10
    ]
   },
   {
    "product": "Governance: Domain 2 \u2013 Organizational Structure",
    "category": "Governance Framework",
-   "total": 80,
+   "total": 104,
    "series": [
     0,
     0,
@@ -112,13 +119,29 @@
     0,
     0,
     30,
-    50
+    51,
+    23
+   ]
+  },
+  {
+   "product": "Governance: Subdomain 4.2 \u2013 Risk & Impact Assessments",
+   "category": "Governance Framework",
+   "total": 70,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    16,
+    43,
+    11
    ]
   },
   {
    "product": "BPG: Clinical Decision Support",
    "category": "Best Practice Guides",
-   "total": 57,
+   "total": 65,
    "series": [
     0,
     20,
@@ -126,11 +149,12 @@
     5,
     3,
     6,
-    11
+    11,
+    8
    ]
   },
   {
-   "product": "Governance: Subdomain 4.2 \u2013 Risk & Impact Assessments",
+   "product": "Governance: Subdomain 4.1 \u2013 Responsible AI Lifecycle Mgmt",
    "category": "Governance Framework",
    "total": 57,
    "series": [
@@ -139,12 +163,28 @@
     0,
     0,
     0,
-    16,
-    41
+    13,
+    33,
+    11
    ]
   },
   {
-   "product": "Governance: Subdomain 4.1 \u2013 Responsible AI Lifecycle Mgmt",
+   "product": "Governance: Domain 3 \u2013 Organizational Resources",
+   "category": "Governance Framework",
+   "total": 48,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    31,
+    5
+   ]
+  },
+  {
+   "product": "Governance: Subdomain 4.5 \u2013 Education, Training & Feedback",
    "category": "Governance Framework",
    "total": 45,
    "series": [
@@ -153,14 +193,15 @@
     0,
     0,
     0,
-    13,
-    32
+    5,
+    35,
+    5
    ]
   },
   {
    "product": "BPG: General Health Advice Chatbot",
    "category": "Best Practice Guides",
-   "total": 43,
+   "total": 44,
    "series": [
     0,
     20,
@@ -168,11 +209,12 @@
     5,
     8,
     4,
-    0
+    0,
+    1
    ]
   },
   {
-   "product": "Governance: Domain 3 \u2013 Organizational Resources",
+   "product": "Governance: Subdomain 4.3 \u2013 Responsible Data Mgmt & Use",
    "category": "Governance Framework",
    "total": 42,
    "series": [
@@ -181,42 +223,15 @@
     0,
     0,
     0,
-    12,
-    30
-   ]
-  },
-  {
-   "product": "Governance: Subdomain 4.5 \u2013 Education, Training & Feedback",
-   "category": "Governance Framework",
-   "total": 39,
-   "series": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    5,
-    34
-   ]
-  },
-  {
-   "product": "Governance: Subdomain 4.3 \u2013 Responsible Data Mgmt & Use",
-   "category": "Governance Framework",
-   "total": 34,
-   "series": [
-    0,
-    0,
-    0,
-    0,
-    0,
     6,
-    28
+    29,
+    7
    ]
   },
   {
    "product": "BPG: EHR Information Retrieval",
    "category": "Best Practice Guides",
-   "total": 31,
+   "total": 36,
    "series": [
     0,
     16,
@@ -224,13 +239,14 @@
     2,
     1,
     4,
-    1
+    1,
+    5
    ]
   },
   {
    "product": "Governance: Subdomain 4.4 \u2013 Third-Party Management",
    "category": "Governance Framework",
-   "total": 25,
+   "total": 33,
    "series": [
     0,
     0,
@@ -238,13 +254,14 @@
     0,
     0,
     4,
-    21
+    22,
+    7
    ]
   },
   {
    "product": "BPG: Prior Authorization Criteria Matching",
    "category": "Best Practice Guides",
-   "total": 21,
+   "total": 22,
    "series": [
     0,
     9,
@@ -252,7 +269,68 @@
     2,
     3,
     4,
-    2
+    2,
+    1
+   ]
+  },
+  {
+   "product": "Governance Framework \u2013 Introduction",
+   "category": "Governance Framework",
+   "total": 19,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    19
+   ]
+  },
+  {
+   "product": "BPG: Agentic AI",
+   "category": "Best Practice Guides",
+   "total": 16,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    16
+   ]
+  },
+  {
+   "product": "Responsible AI Content (Community)",
+   "category": "Responsible AI Guide",
+   "total": 14,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    12
+   ]
+  },
+  {
+   "product": "Implementation Playbook: Ambient AI",
+   "category": "Implementation Playbooks",
+   "total": 9,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9
    ]
   },
   {
@@ -266,12 +344,58 @@
     0,
     0,
     7,
-    1
+    1,
+    0
    ]
   },
   {
-   "product": "Responsible AI Content (Community)",
+   "product": "BPG: Wellness Applications",
+   "category": "Best Practice Guides",
+   "total": 8,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "product": "Joint Commission\u2013CHAI: Responsible Use of AI in Healthcare",
    "category": "Responsible AI Guide",
+   "total": 5,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "product": "BPG: Clinical Trials",
+   "category": "Best Practice Guides",
+   "total": 3,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "product": "Applied Model Card (Registry)",
+   "category": "Tools",
    "total": 1,
    "series": [
     0,
@@ -280,14 +404,15 @@
     0,
     0,
     0,
-    1
+    1,
+    0
    ]
   }
  ],
  "categories": [
   {
    "category": "Governance Framework",
-   "total": 776,
+   "total": 929,
    "series": [
     0,
     0,
@@ -295,12 +420,13 @@
     12,
     18,
     225,
-    521
+    537,
+    137
    ]
   },
   {
    "category": "Reports",
-   "total": 318,
+   "total": 339,
    "series": [
     0,
     0,
@@ -308,12 +434,13 @@
     81,
     78,
     74,
-    85
+    89,
+    17
    ]
   },
   {
    "category": "Responsible AI Guide",
-   "total": 235,
+   "total": 264,
    "series": [
     9,
     28,
@@ -321,12 +448,13 @@
     41,
     30,
     47,
-    41
+    45,
+    25
    ]
   },
   {
    "category": "Best Practice Guides",
-   "total": 152,
+   "total": 194,
    "series": [
     0,
     65,
@@ -334,25 +462,13 @@
     14,
     15,
     18,
-    14
-   ]
-  },
-  {
-   "category": "Medicaid AI Series",
-   "total": 142,
-   "series": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    125,
-    17
+    14,
+    42
    ]
   },
   {
    "category": "Tools",
-   "total": 132,
+   "total": 161,
    "series": [
     2,
     16,
@@ -360,7 +476,36 @@
     15,
     23,
     19,
-    20
+    24,
+    25
+   ]
+  },
+  {
+   "category": "Medicaid AI Series",
+   "total": 152,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    125,
+    17,
+    10
+   ]
+  },
+  {
+   "category": "Implementation Playbooks",
+   "total": 9,
+   "series": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9
    ]
   }
  ],
@@ -1262,8 +1407,83 @@
   },
   {
    "date": "2026-06-29",
-   "count": 1,
-   "cumulative": 1755
+   "count": 16,
+   "cumulative": 1770
+  },
+  {
+   "date": "2026-06-30",
+   "count": 13,
+   "cumulative": 1783
+  },
+  {
+   "date": "2026-07-01",
+   "count": 25,
+   "cumulative": 1808
+  },
+  {
+   "date": "2026-07-02",
+   "count": 36,
+   "cumulative": 1844
+  },
+  {
+   "date": "2026-07-03",
+   "count": 11,
+   "cumulative": 1855
+  },
+  {
+   "date": "2026-07-04",
+   "count": 11,
+   "cumulative": 1866
+  },
+  {
+   "date": "2026-07-05",
+   "count": 2,
+   "cumulative": 1868
+  },
+  {
+   "date": "2026-07-06",
+   "count": 26,
+   "cumulative": 1894
+  },
+  {
+   "date": "2026-07-07",
+   "count": 24,
+   "cumulative": 1918
+  },
+  {
+   "date": "2026-07-08",
+   "count": 28,
+   "cumulative": 1946
+  },
+  {
+   "date": "2026-07-09",
+   "count": 43,
+   "cumulative": 1989
+  },
+  {
+   "date": "2026-07-10",
+   "count": 15,
+   "cumulative": 2004
+  },
+  {
+   "date": "2026-07-11",
+   "count": 14,
+   "cumulative": 2018
+  },
+  {
+   "date": "2026-07-12",
+   "count": 3,
+   "cumulative": 2021
+  },
+  {
+   "date": "2026-07-13",
+   "count": 25,
+   "cumulative": 2046
+  },
+  {
+   "date": "2026-07-14",
+   "count": 2,
+   "cumulative": 2048
   }
  ],
  "monthly_totals": [
@@ -1299,14 +1519,35 @@
   },
   {
    "month": "2026-06",
-   "count": 698,
-   "orgs": 409
+   "count": 726,
+   "orgs": 425
+  },
+  {
+   "month": "2026-07",
+   "count": 265,
+   "orgs": 156
   }
  ],
  "top_orgs": [
   {
    "org": "CHAI",
    "count": 12
+  },
+  {
+   "org": "Penn Medicine",
+   "count": 12
+  },
+  {
+   "org": "Self",
+   "count": 10
+  },
+  {
+   "org": "MV",
+   "count": 10
+  },
+  {
+   "org": "NYC H+H",
+   "count": 9
   },
   {
    "org": "National Council for Mental Wellbeing",
@@ -1317,7 +1558,7 @@
    "count": 9
   },
   {
-   "org": "Self",
+   "org": "Sutter Health",
    "count": 8
   },
   {
@@ -1341,6 +1582,14 @@
    "count": 8
   },
   {
+   "org": "Toothapps.com",
+   "count": 8
+  },
+  {
+   "org": "John Muir Health",
+   "count": 8
+  },
+  {
    "org": "Student",
    "count": 7
   },
@@ -1353,37 +1602,13 @@
    "count": 7
   },
   {
+   "org": "Optum",
+   "count": 6
+  },
+  {
    "org": "Mayo Clinic",
    "count": 6
-  },
-  {
-   "org": "Sutter Health",
-   "count": 6
-  },
-  {
-   "org": "FOLKS",
-   "count": 6
-  },
-  {
-   "org": "DaVita",
-   "count": 6
-  },
-  {
-   "org": "Bassett Healthcare Network",
-   "count": 6
-  },
-  {
-   "org": "Optum",
-   "count": 5
-  },
-  {
-   "org": "chai",
-   "count": 5
-  },
-  {
-   "org": "Mercy",
-   "count": 5
   }
  ],
- "org_not_provided": 337
+ "org_not_provided": 394
 }
